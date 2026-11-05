@@ -20,7 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} antialiased`}>{children}</body>
+      <body className={`${inter.variable} antialiased`}>{children}<footer style={{ padding: "0.75rem", textAlign: "center", fontSize: "0.75rem" }}><a href="/knicks-knacks/copyright.html">© 2026 Nichalas Barnes and contributors · Copyright and licensing</a></footer></body>
     </html>
   );
 }

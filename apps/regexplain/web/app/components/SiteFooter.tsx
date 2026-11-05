@@ -41,6 +41,7 @@ export default function SiteFooter() {
             <span>Built by {siteConfig.creator}</span>
           </a>
           <a href={siteConfig.sourceUrl}>View source</a>
+          <a href="/copyright.html">© 2026 Nichalas Barnes · Copyright and licensing</a>
           <a
             className="support-link"
             href={siteConfig.supportUrl}

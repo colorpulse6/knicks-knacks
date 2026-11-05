@@ -73,6 +73,8 @@ jobs:
       - name: Prepare deployment directory
         run: |
           mkdir -p ./deploy
+          cp sites/copyright.html ./deploy/copyright.html
+          cp sites/source-license.txt ./deploy/source-license.txt
 
           # Copy each game to its own directory
           cp -r games/wordle/web/out ./deploy/wordle
@@ -623,6 +625,7 @@ jobs:
                 <div class="stats-section" id="stats-section"></div>
 
                 <footer>
+                  <p>© 2026 Nichalas Barnes · <a href="./copyright.html">Copyright and licensing</a></p>
                   <p>Built with Next.js &middot; <a href="https://github.com/colorpulse6/knicks-knacks">Source</a></p>
                 </footer>
               </div>

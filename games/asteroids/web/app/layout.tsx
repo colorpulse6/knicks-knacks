@@ -22,7 +22,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${spaceMono.variable} antialiased font-mono`}>
         {children}
-      </body>
+      <footer style={{ padding: "0.75rem", textAlign: "center", fontSize: "0.75rem" }}><a href="/knicks-knacks/copyright.html">© 2026 Nichalas Barnes and contributors · Copyright and licensing</a></footer></body>
     </html>
   );
 }

@@ -67,7 +67,7 @@ export default function RootLayout({
               </div>
             </header>
             <main className="py-6">{children}</main>
-            <footer className="flex items-center justify-end gap-2 border-t border-rule py-5 text-xs uppercase tracking-[0.08em] text-ink-soft">
+            <footer className="flex flex-wrap items-center justify-end gap-2 border-t border-rule py-5 text-xs uppercase tracking-[0.08em] text-ink-soft">
               <a
                 href={SITE.creatorUrl}
                 className="flex items-center gap-2 no-underline text-inherit hover:text-ink"
@@ -84,6 +84,7 @@ export default function RootLayout({
                 />
                 Built by {SITE.creator}
               </a>
+              <a href="/copyright.html">© 2026 Nichalas Barnes · Copyright and licensing</a>
             </footer>
           </div>
         </ClientProviders>

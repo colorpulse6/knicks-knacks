@@ -58,7 +58,7 @@ export default function Home() {
         </section>
 
         <LearningSections />
-        <ExampleGrid />
+        <ExampleGrid showHubLink />
       </main>
       <SiteFooter />
     </>

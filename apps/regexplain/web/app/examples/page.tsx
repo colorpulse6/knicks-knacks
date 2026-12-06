@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 
 import ExampleGrid from "../components/ExampleGrid";
 import SiteFooter from "../components/SiteFooter";
-import SiteHeader from "../components/SiteHeader";
 import { createPageMetadata } from "../lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
@@ -15,7 +14,25 @@ export const metadata: Metadata = createPageMetadata({
 export default function ExamplesIndexPage() {
   return (
     <>
-      <SiteHeader />
+      <header className="site-header">
+        <div className="site-header__inner">
+          <a className="terminal-brand" href="/" aria-label="Regexplain home">
+            <span className="terminal-brand__prompt" aria-hidden="true">
+              &gt;_
+            </span>
+            <span>regexplain</span>
+          </a>
+          <div className="terminal-status" aria-label="JavaScript engine ready">
+            <span className="terminal-status__light" aria-hidden="true" />
+            ECMASCRIPT READY
+          </div>
+          <nav className="site-nav" aria-label="Examples navigation">
+            <a href="/#workbench">Workbench</a>
+            <a href="/#how-it-works">How It Works</a>
+            <a href="#support">Support</a>
+          </nav>
+        </div>
+      </header>
       <main className="site-main">
         <section className="hero" aria-labelledby="examples-hub-title">
           <div className="hero__intro">

@@ -1,6 +1,12 @@
 import { examples } from "../data/examples";
 
-export default function ExampleGrid() {
+interface ExampleGridProps {
+  readonly showHubLink?: boolean;
+}
+
+export default function ExampleGrid({
+  showHubLink = false,
+}: ExampleGridProps) {
   return (
     <section
       id="examples"
@@ -15,6 +21,12 @@ export default function ExampleGrid() {
         <p>
           Practical patterns with explicit tradeoffs, test strings, and common
           mistakes.
+          {showHubLink ? (
+            <>
+              {" "}
+              <a href="/examples">Browse all examples</a>.
+            </>
+          ) : null}
         </p>
       </div>
       <div className="example-grid">

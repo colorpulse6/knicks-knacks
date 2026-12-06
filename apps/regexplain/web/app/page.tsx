@@ -1,10 +1,19 @@
+import type { Metadata } from "next";
+
 import ExampleGrid from "./components/ExampleGrid";
 import JsonLd from "./components/JsonLd";
 import LearningSections from "./components/LearningSections";
 import RegexWorkbench from "./components/RegexWorkbench";
 import SiteFooter from "./components/SiteFooter";
 import SiteHeader from "./components/SiteHeader";
-import { homepageJsonLd } from "./lib/seo";
+import { createPageMetadata, homepageJsonLd } from "./lib/seo";
+import { siteConfig } from "./lib/site";
+
+export const metadata: Metadata = createPageMetadata({
+  title: siteConfig.title,
+  description: siteConfig.description,
+  path: "/",
+});
 
 export default function Home() {
   return (

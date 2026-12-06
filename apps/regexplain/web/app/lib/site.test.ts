@@ -15,7 +15,7 @@ describe("siteConfig", () => {
       name: "Regexplain",
       title: "Regexplain — Regex Explainer & Tester",
       description:
-        "Explain, test, and learn regular expressions with clear breakdowns and practical examples.",
+        "Explain, test, and debug regular expressions interactively with token-by-token breakdowns, live match highlighting, and practical regex examples.",
       creator: "Nic Barnes",
       publisher: "Regexplain",
       sourceUrl:

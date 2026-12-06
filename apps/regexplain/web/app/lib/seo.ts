@@ -49,19 +49,7 @@ export function buildRootMetadata(
     creator: siteConfig.creator,
     publisher: siteConfig.publisher,
     category: "technology",
-    alternates: { canonical: "/" },
     manifest: "/manifest.webmanifest",
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-image-preview": "large",
-        "max-snippet": -1,
-        "max-video-preview": -1,
-      },
-    },
     openGraph: {
       type: "website",
       locale: "en_US",

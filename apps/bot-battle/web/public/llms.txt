@@ -1,0 +1,7 @@
+# BotBattle
+
+> Compare AI model responses side by side with latency, token usage, throughput, and comparative analysis in one browser benchmark.
+
+## Pages
+- [Home / Model Benchmark](https://www.botbattle.cc/): Run one prompt across multiple leading LLMs simultaneously and compare output quality, latency, and token metrics side by side.
+- [Copyright and licensing](https://www.botbattle.cc/copyright.html): Reuse permissions and licensing terms.

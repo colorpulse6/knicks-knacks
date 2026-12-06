@@ -5,7 +5,9 @@ import { SITE } from "./config/site";
 import { serializeJsonLd, WEB_APPLICATION_JSON_LD } from "./structured-data";
 
 export const metadata: Metadata = {
-  title: SITE.pageTitle,
+  title: {
+    absolute: SITE.homeTitle,
+  },
   description: SITE.description,
   alternates: {
     canonical: "/",

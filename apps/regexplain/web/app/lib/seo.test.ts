@@ -12,7 +12,6 @@ describe("buildRootMetadata", () => {
       title: siteConfig.title,
       description: siteConfig.description,
       applicationName: siteConfig.name,
-      alternates: { canonical: "/" },
       openGraph: {
         type: "website",
         locale: "en_US",
@@ -100,7 +99,8 @@ describe("createPageMetadata", () => {
       },
     });
 
-    expect(buildRootMetadata({}).alternates).toEqual({ canonical: "/" });
+    expect(buildRootMetadata({})).not.toHaveProperty("alternates");
+    expect(buildRootMetadata({})).not.toHaveProperty("robots");
   });
 });
 

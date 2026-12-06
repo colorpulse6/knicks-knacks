@@ -89,7 +89,31 @@ jobs:
           <head>
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>Knicks-Knacks Arcade</title>
+            <title>Knicks-Knacks Arcade — Free Browser Games</title>
+            <meta name="description" content="Play free browser-based arcade and puzzle games including Wordle, 2048, Asteroids, Brickles, and Sector Zero. No sign-up required.">
+            <link rel="canonical" href="https://colorpulse6.github.io/knicks-knacks/">
+            <meta property="og:type" content="website">
+            <meta property="og:title" content="Knicks-Knacks Arcade — Free Browser Games">
+            <meta property="og:description" content="A curated arcade of free browser-based games: Wordle, 2048, Asteroids, Brickles, and Sector Zero.">
+            <meta property="og:url" content="https://colorpulse6.github.io/knicks-knacks/">
+            <meta name="twitter:card" content="summary">
+            <meta name="twitter:title" content="Knicks-Knacks Arcade — Free Browser Games">
+            <meta name="twitter:description" content="Play Wordle, 2048, Asteroids, Brickles, and Sector Zero right in your browser.">
+            <script type="application/ld+json">
+            {
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              "name": "Knicks-Knacks Arcade",
+              "url": "https://colorpulse6.github.io/knicks-knacks/",
+              "description": "A curated arcade of free browser-based games including Wordle, 2048, Asteroids, Brickles, and Sector Zero.",
+              "author": {
+                "@type": "Person",
+                "@id": "https://nichalasbarnes.com/#person",
+                "name": "Nichalas Barnes",
+                "url": "https://nichalasbarnes.com/"
+              }
+            }
+            </script>
             <link rel="preconnect" href="https://fonts.googleapis.com">
             <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
             <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">

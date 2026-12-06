@@ -17,8 +17,11 @@ describe("crawler metadata routes", () => {
     });
   });
 
-  it("publishes only the canonical homepage in the sitemap", () => {
-    expect(sitemap()).toEqual([{ url: "https://www.botbattle.cc/" }]);
+  it("publishes canonical public pages in the sitemap", () => {
+    expect(sitemap()).toEqual([
+      { url: "https://www.botbattle.cc/" },
+      { url: "https://www.botbattle.cc/copyright.html" },
+    ]);
   });
 
   it("describes the installable BotBattle app", () => {

@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export const metadata: Metadata = {
   title: "API Key Settings",
   description:
-    "Configure provider API keys used by BotBattle in this browser.",
+    "Configure and store your OpenAI, Anthropic, Google, and other provider API keys locally in this browser for BotBattle runs.",
   alternates: { canonical: "/settings" },
   robots: { index: false, follow: true },
 };

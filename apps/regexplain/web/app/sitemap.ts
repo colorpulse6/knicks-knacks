@@ -10,5 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...examples.map(({ slug }) => ({
       url: absoluteUrl(`/examples/${slug}`),
     })),
+    { url: absoluteUrl("/copyright.html") },
   ];
 }

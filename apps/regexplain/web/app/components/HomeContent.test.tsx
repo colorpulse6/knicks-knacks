@@ -69,6 +69,9 @@ describe("permanent homepage content", () => {
       examples.map((example) => `/examples/${example.slug}`),
     );
     expect(links.every((link) => link.tagName === "A")).toBe(true);
+    expect(
+      within(container).getByRole("link", { name: "Browse all examples" }),
+    ).toHaveAttribute("href", "/examples");
   });
 
   it("keeps the four core FAQ answers in the initial server-rendered tree", () => {

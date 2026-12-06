@@ -174,6 +174,15 @@ describe("worked example route generation", () => {
     expect(
       page.getByRole("link", { name: "Try This Pattern" }),
     ).toHaveAttribute("href", "/?example=email-regex#workbench");
+    expect(
+      page.getByRole("link", { name: "All examples" }),
+    ).toHaveAttribute("href", "/examples");
+    expect(
+      page.getByRole("link", { name: "Examples" }),
+    ).toHaveAttribute("href", "/examples");
+    expect(
+      page.getByRole("link", { name: "Back to all examples" }),
+    ).toHaveAttribute("href", "/examples");
   });
 
   it("renders every checked-in example from the shared source", async () => {

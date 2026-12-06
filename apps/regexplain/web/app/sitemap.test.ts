@@ -10,11 +10,13 @@ describe("sitemap", () => {
 
     expect(urls).toEqual([
       "https://www.regexplain.cc/",
+      "https://www.regexplain.cc/examples",
       ...examples.map(
         ({ slug }) => `https://www.regexplain.cc/examples/${slug}`,
       ),
+      "https://www.regexplain.cc/copyright.html",
     ]);
-    expect(entries).toHaveLength(6);
+    expect(entries).toHaveLength(8);
     expect(
       urls.every((url) => !url.includes("/api/") && !url.includes("?")),
     ).toBe(true);

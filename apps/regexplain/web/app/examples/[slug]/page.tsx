@@ -55,7 +55,7 @@ export default async function ExamplePage({ params }: ExamplePageProps) {
             ECMASCRIPT READY
           </div>
           <nav className="site-nav" aria-label="Example navigation">
-            <a href="/#examples">All examples</a>
+            <a href="/examples">All examples</a>
             <a href="/#workbench">Workbench</a>
           </nav>
         </div>
@@ -66,7 +66,7 @@ export default async function ExamplePage({ params }: ExamplePageProps) {
           <nav className="example-breadcrumb" aria-label="Breadcrumb">
             <a href="/">Regexplain</a>
             <span aria-hidden="true">/</span>
-            <a href="/#examples">Examples</a>
+            <a href="/examples">Examples</a>
             <span aria-hidden="true">/</span>
             <span aria-current="page">{example.name}</span>
           </nav>
@@ -203,7 +203,7 @@ export default async function ExamplePage({ params }: ExamplePageProps) {
             </a>
             <a
               className="terminal-button terminal-button--secondary"
-              href="/#examples"
+              href="/examples"
             >
               Back to all examples
             </a>

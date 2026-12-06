@@ -1,0 +1,14 @@
+# Regexplain
+
+> Interactive JavaScript regular expression explainer, match tester, and example library.
+
+## Core Pages
+- [Home / Regex Workbench](https://www.regexplain.cc/): Decode, test, and debug ECMAScript regular expressions in the browser with local syntax breakdowns and optional AI summaries.
+- [Regex Examples Index](https://www.regexplain.cc/examples): Curated library of practical regular expressions with tradeoffs and test cases.
+
+## Example Breakdowns
+- [Email address regex](https://www.regexplain.cc/examples/email-regex)
+- [Password format regex](https://www.regexplain.cc/examples/password-regex)
+- [Phone number regex](https://www.regexplain.cc/examples/phone-number-regex)
+- [URL regex](https://www.regexplain.cc/examples/url-regex)
+- [Hex color regex](https://www.regexplain.cc/examples/hex-color-regex)
